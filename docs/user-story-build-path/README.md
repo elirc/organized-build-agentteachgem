@@ -1,5 +1,14 @@
 # User Story Build Path
 
+> **Status (2026-10-06):** This repository is a snapshot of the baseline import of [elirc/3buildagentteachgem](https://github.com/elirc/3buildagentteachgem), taken before that repository's 19-story backlog shipped (PRs #1-#22). That backlog was deliberately written not to
+> overlap these 10 stories, so they remain open build exercises. Spot checks of
+> Stories 2, 7 and 8 against this snapshot found them unbuilt: `ClassSection`
+> has no soft-delete field, `Enrollment` has no `notes` field, and the
+> interventions page has no `filter=mine`. Two stories name fields that do
+> not exist: Story 5's `Enrollment.absences` (count `Attendance` rows instead)
+> and Story 7's `InterventionPlan.advisorId` (filter on `createdById` or on the
+> student's `advisorId`). Check `prisma/schema.prisma` before you design.
+
 Welcome to your first sprint. This suite contains a progressive set of 10 user stories—real features that a user of the Agentic Education Operations platform would actually want. 
 
 ## How to Use These Stories

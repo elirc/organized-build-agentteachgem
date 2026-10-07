@@ -1,5 +1,25 @@
 # Architectural Cartographer Suite
 
+> **Before you start (2026-10-06):** This repository is a snapshot of the baseline import of [elirc/3buildagentteachgem](https://github.com/elirc/3buildagentteachgem), taken before that repository's 19-story backlog shipped (PRs #1-#22). The `docs/` suites were written
+> against this tree, but a few exercises describe schema fields or functions
+> that do not exist. Checked against this snapshot:
+>
+> - `Enrollment.absences` (`user-story-build-path/01-stories.md`, Story 5)
+>   does not exist. Absences are counted from the `Attendance` table, as the
+>   dashboard does at `src/app/page.tsx:49`.
+> - `InterventionPlan.advisorId` (Story 7) does not exist. The plan has
+>   `createdById` (`prisma/schema.prisma:207`); the *student* has `advisorId`
+>   (`:64`).
+> - `completePlanAction` is not in `src/app/actions.ts`, as `docs/architecture.md`
+>   Lab 3 says. It is an inline server action in
+>   `src/app/interventions/page.tsx:15`.
+> - Story 3 asks whether `NoteVisibility` is a Prisma enum. The schema has no
+>   enums at all; every status is a `String`.
+> - `tsconfig.json:32-33` maps `@/ui` to `src/packages/ui`, which does not
+>   exist.
+>
+> When this suite and `prisma/schema.prisma` disagree, the schema wins.
+
 Welcome to the Architectural Cartographer Suite for the Agentic Education Operations platform. This suite is designed to be your primary technical onboarding manual, written from the perspective of a senior engineer mentoring a developer they genuinely want to see succeed. 
 
 ## Purpose

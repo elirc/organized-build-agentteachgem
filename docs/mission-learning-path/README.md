@@ -1,5 +1,11 @@
 # Mission Learning Path Suite
 
+> **Before you start (2026-10-06):** This repository is a snapshot of the baseline import of [elirc/3buildagentteachgem](https://github.com/elirc/3buildagentteachgem), taken before that repository's 19-story backlog shipped (PRs #1-#22). Missions cite exact files and line
+> ranges, and spot checks match this tree (for example, `getActiveUser` starts
+> at `src/packages/shared/auth.ts:18`). If a range looks off, search for the
+> named symbol. Known doc-vs-code drift is listed at the top of
+> `docs/architectural-cartographer/README.md`.
+
 Welcome to the Mission Learning Path. This suite is not documentation to be read passively; it is an active training campaign. You are not reading—you are executing missions to build your muscle memory and intuition within this specific codebase.
 
 ## How to Use This Suite
